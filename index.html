@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glowra.AI - Personalized Wellness</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #F7FAFC;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #FF6B6B, #FFD93D);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      text-align: center;
+      padding: 20px;
+    }
+    .btn {
+      background: linear-gradient(90deg, #4ECDC4, #36D1DC);
+      color: white;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 50px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s;
+      margin-bottom: 40px;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+    }
+    .about-ceo, .condition {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      margin-top: 20px;
+      text-align: left;
+    }
+    .about-ceo h2, .condition h2 {
+      color: #FF6B6B;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+    .condition h3 {
+      color: #4ECDC4;
+      margin-top: 20px;
+    }
+    .condition ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .condition ul li {
+      margin-bottom: 8px;
+      padding: 8px;
+      background: #F7FAFC;
+      border-radius: 6px;
+    }
+    footer {
+      background: linear-gradient(90deg, #FF6B6B, #FFD93D);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 16px;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Glowra.AI - Your Wellness Partner</header>
+
+  <div class="container">
+    <h1>Welcome to Glowra.AI</h1>
+    <p>Your personalized health, fitness, and nutrition journey starts here.</p>
+    <button class="btn" onclick="startCheck()">Start Wellness Check</button>
+
+    <div class="about-ceo">
+      <h2>About the CEO</h2>
+      <p>
+        <strong>Swashree Samikshya</strong> is a 17-year-old designer, entrepreneur, and the visionary behind Glowra.AI.  
+        Passionate about health, fitness, and AI technology, she combines creativity and innovation to make personalized wellness accessible to everyone.  
+        At just 17, she is already shaping the future of digital health platforms, proving age is never a barrier to creating impact.
+      </p>
+      <p>
+        As a designer, she focuses on building modern, user-friendly interfaces, ensuring Glowra.AI is functional, visually appealing, and easy to use.  
+        Her mission is to help people take control of their health with AI-powered, personalized guidance.
+      </p>
+    </div>
+
+    <!-- General Health -->
+    <div class="condition">
+      <h2>General Health Plan</h2>
+      <h3>🍎 Diet</h3>
+      <ul>
+        <li>Breakfast: Vegetable oats or scrambled eggs with multigrain toast</li>
+        <li>Lunch: Brown rice or roti, dal, mixed vegetable curry, and salad</li>
+        <li>Dinner: Grilled chicken/fish or tofu/paneer with vegetables</li>
+        <li>Snacks: Seasonal fruits, green tea</li>
+      </ul>
+      <h3>💪 Workouts & Yoga</h3>
+      <ul>
+        <li>20 mins brisk walk</li>
+        <li>10 mins yoga (cobra, bridge, child’s pose)</li>
+        <li>10 mins sun exposure</li>
+      </ul>
+    </div>
+
+    <!-- Diabetes / Hypertension -->
+    <div class="condition">
+      <h2>Diabetes / Hypertension Plan</h2>
+      <h3>🍎 Diet</h3>
+      <ul>
+        <li>Breakfast: Moong dal cheela or vegetable upma</li>
+        <li>Lunch: 2 multigrain rotis, dal, non-starchy vegetables, curd</li>
+        <li>Dinner: Grilled fish or chicken with sautéed vegetables</li>
+        <li>Snacks: Sprouts salad, handful of nuts</li>
+      </ul>
+      <h3>💪 Workouts & Yoga</h3>
+      <ul>
+        <li>30 mins brisk walk</li>
+        <li>Light yoga 10–15 mins (sun salutations, cat-cow, seated forward bend)</li>
+        <li>Breathing exercises (10 mins):
+          <ul>
+            <li>Anulom Vilom (Alternate Nostril Breathing) - 5 mins</li>
+            <li>Bhramari (Humming Bee Breath) - 3 mins</li>
+            <li>Deep Belly Breathing - 2 mins</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Respiratory Health -->
+    <div class="condition">
+      <h2>Respiratory Health Plan</h2>
+      <h3>🍎 Diet</h3>
+      <ul>
+        <li>Breakfast: Poha with vegetables or boiled eggs with spinach</li>
+        <li>Lunch: Brown rice, dal, steamed broccoli, protein (chicken/tofu)</li>
+        <li>Dinner: Soup with mixed vegetables and grilled protein</li>
+        <li>Snacks: Carrot and beetroot juice, citrus fruits</li>
+      </ul>
+      <h3>💪 Workouts & Yoga</h3>
+      <ul>
+        <li>20 mins light cycling or walking</li>
+        <li>Breathing exercises:
+          <ul>
+            <li>Diaphragmatic Breathing</li>
+            <li>Pursed-lip Breathing</li>
+            <li>Box Breathing (4-4-4-4)</li>
+          </ul>
+        </li>
+        <li>Extra Exercises:
+          <ul>
+            <li>Kapalabhati Pranayama</li>
+            <li>Shoulder-Opening Yoga Poses</li>
+            <li>Thoracic Stretch</li>
+            <li>Supported Bridge Pose</li>
+            <li>Light Dumbbell Pullover (1-2kg)</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Thyroid Health -->
+    <div class="condition">
+      <h2>Thyroid Health Plan</h2>
+      <h3>🍎 Diet</h3>
+      <ul>
+        <li>Breakfast: Oats porridge with cinnamon and chia seeds or vegetable omelette</li>
+        <li>Lunch: 2–3 multigrain rotis, dal, steamed vegetables, small dairy/iodine foods</li>
+        <li>Dinner: Grilled chicken/fish/tofu, light vegetable soup, steamed greens</li>
+        <li>Snacks: Green smoothie, roasted pumpkin seeds or walnuts</li>
+      </ul>
+      <h3>💪 Workouts & Yoga</h3>
+      <ul>
+        <li>20–25 mins daily yoga routine:
+          <ul>
+            <li>Sun Salutation (5 rounds)</li>
+            <li>Shoulder Stand – 2–3 mins</li>
+            <li>Plow Pose – 2 mins</li>
+            <li>Bridge Pose – 2 mins</li>
+            <li>Fish Pose – 2 mins</li>
+            <li>Cat-Cow Stretch – 3 mins</li>
+            <li>Cobra Pose – 2 mins</li>
+            <li>Seated Forward Bend – 2–3 mins</li>
+            <li>Anulom Vilom Breathing – 5 mins</li>
+          </ul>
+        </li>
+        <li>Workout: 20–25 mins brisk walk, 10 mins bodyweight exercises, 5–10 mins stretching</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2025 | CEO & Co-Founder: <strong>Swashree Samikshya</strong>
+  </footer>
+
+  <script>
+    function startCheck() {
+      alert('The wellness check will start soon!');
+    }
+  </script>
+
+</body>
+</html>
